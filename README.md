@@ -153,7 +153,9 @@ svg" width="100%" alt="GitHub contribution snake animation"/>
 
 🐍 My Contribution Snake
 
-<img src="https://raw.githubusercontent.com/Feddah-NOVA-X/Feddah-NOVA-X/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Feddah-NOVA-X/Feddah-NOVA-X/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 
 ⸻

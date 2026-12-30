@@ -133,8 +133,8 @@ Understand the problem → Design the logic → Implement → Test → Improve.
 
 📊 GitHub Overview
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Feddah-NOVA-X&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Feddah-NOVA-X&layout=compact&theme=rose_pine&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Feddah-NOVA-X&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Feddah-NOVA-X&layout=compact&theme=rose_pine&hide_border=true" />
 </div>
 
 

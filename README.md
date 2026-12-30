@@ -143,7 +143,7 @@ Understand the problem → Design the logic → Implement → Test → Improve.
 
 🐍 My Contribution Journey
 <div align="center">
-<img src="github-contribution-grid-snake.svg" />
+<img src="[github-contribution-grid-snake.svg](https://github.com/Feddah-NOVA-X/snake.yml/blob/output/github-contribution-grid-snake.svg)" />
 </div>
 
 

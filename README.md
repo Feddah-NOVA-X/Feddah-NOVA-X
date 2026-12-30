@@ -151,6 +151,14 @@ svg" width="100%" alt="GitHub contribution snake animation"/>
 ⸻
 
 
+🐍 My Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Feddah-NOVA-X/Feddah-NOVA-X/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+
+
+⸻
+
+
 🧠 My Philosophy
 Code is not just about telling a computer what to do.
 It’s about understanding problems, discovering connections, and designing meaningful solutions.

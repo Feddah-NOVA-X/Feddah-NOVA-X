@@ -1,8 +1,12 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=180&section=header&text=Feddah&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Python%20Developer%20%7C%20Aspiring%20Software%20Engineer&descSize=15&descAlignY=70" width="100%"/>
 🌷 Hello, World! I’m Feddah 🤍
+  
 Python Developer | Aspiring Software Engineer
+
+
 Curious mind. Logical thinking. Creative building.
+
 I enjoy programming, connecting ideas, and discovering how different systems work together.
 🐈 · 🌸 · 💻
 </div>

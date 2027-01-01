@@ -180,7 +180,3 @@ Keep learning. Keep building. Stay curious.
 🐈 🤍 🌷
 </div>
 
-
-
-<h3>📊 GitHub Overview</h3>
-<div align="center">

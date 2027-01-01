@@ -141,7 +141,7 @@ Understand → Design → Implement → Test → Improve
 
 🐍 My Contribution Journey
 <div align="center">
-<img src="https://raw.githubusercontent.com/Feddah-NOVA-X/Feddah-NOVA-X/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://github.com/Feddah-NOVA-X/snake.yml/blob/output/github-contribution-grid-snake.svg" />
 </div>
 
 

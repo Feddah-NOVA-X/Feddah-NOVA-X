@@ -160,14 +160,14 @@ Understand → Design → Implement → Test → Improve
 
 <h3>🧠 My Philosophy</h3>
 <div align="center">
-Code is not just about telling a computer what to do.
-It’s about understanding problems, discovering connections, and designing meaningful solutions.
-🌸 I think.
-🌸 I build.
-🌸 I experiment.
-🌸 I break things.
-🌸 I debug.
-🌸 I improve.
+Code is not just about telling a computer what to do.<br>
+It’s about understanding problems, discovering connections, and designing meaningful solutions.<br>
+🌸 I think.\
+🌸 I build.\
+🌸 I experiment.\
+🌸 I break things.\
+🌸 I debug.\
+🌸 I improve.\
 </div>
 
 

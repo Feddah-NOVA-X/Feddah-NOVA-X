@@ -162,12 +162,12 @@ Understand → Design → Implement → Test → Improve
 <div align="center">
 Code is not just about telling a computer what to do.<br>
 It’s about understanding problems, discovering connections, and designing meaningful solutions.<br>
-🌸 I think.\
-🌸 I build.\
-🌸 I experiment.\
-🌸 I break things.\
-🌸 I debug.\
-🌸 I improve.\
+🌸 I think.<br>
+🌸 I build.<br>
+🌸 I experiment.<br>
+🌸 I break things.<br>
+🌸 I debug.<br>
+🌸 I improve.<br>
 </div>
 
 

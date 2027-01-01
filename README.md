@@ -1,13 +1,14 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=180&section=header&text=Feddah&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Python%20Developer%20%7C%20Aspiring%20Software%20Engineer&descSize=15&descAlignY=70" width="100%"/>
-🌷 Hello, World! I’m Feddah 🤍
-  
-Python Developer | Aspiring Software Engineer
+<h2>🌷 Hello, World! I’m Feddah 🤍
 
+	Python Developer | Aspiring Software Engineer
+</h2>
 
 Curious mind. Logical thinking. Creative building.
 
 I enjoy programming, connecting ideas, and discovering how different systems work together.
+
 🐈 · 🌸 · 💻
 </div>
 
@@ -15,28 +16,31 @@ I enjoy programming, connecting ideas, and discovering how different systems wor
 ⸻
 
 
-**🌷 About Me
+<h3>🌷 About Me</h3>
 
 I’m a self-taught developer passionate about programming, logical thinking, and software engineering.
-I enjoy understanding how things work and turning complex problems into structured, reliable systems.
-🐍 Focused on Python and software development.
-🧠 Interested in algorithms, problem-solving, and system design.
-🧩 Love connecting concepts and building interconnected systems.
-💻 Enjoy creating clean and structured CLI applications.
-🎮 Exploring game development and interactive storytelling.
-📚 Value understanding, experimentation, and continuous learning.
-I don’t just write code to make things work.
-I enjoy understanding the logic behind them.
 
+I enjoy understanding how things work and turning complex problems into structured, reliable systems.
+
+◆ 🐍 Focused on Python and software development.\
+◆ 🧠 Interested in algorithms, problem-solving, and system design.\
+◆ 🧩 Love connecting concepts and building interconnected systems.\
+◆ 💻 Enjoy creating clean and structured CLI applications.\
+◆ 🎮 Exploring game development and interactive storytelling.\
+◆ 📚 Value understanding, experimentation, and continuous learning.<br>
+
+
+	I don’t just write code to make things work.
+	I enjoy understanding the logic behind them.
 
 ⸻
 
 
-🧰 Tech Stack
+<h3>🧰 Tech Stack</h3>
 <div align="center">
-Languages & Technologies
+<br>Languages & Technologies<br>
 <img src="https://skillicons.dev/icons?i=python,html,css&theme=light" />
-Tools & Environment
+<br>Tools & Environment<br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
 </div>
 
@@ -44,7 +48,7 @@ Tools & Environment
 ⸻
 
 
-🚀 Featured Projects
+<h3>🚀 Featured Projects</h3>
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -120,16 +124,17 @@ Python Game Development Game Systems Interactive Storytelling
 ⸻
 
 
-🌱 Currently Learning
+<h3>🌱 Currently Learning</h3>
 <div align="center">
-Area Focus
-🧱 Data Structures Lists, Stacks, and Queues
-⚙️ Algorithms Problem-solving and logical thinking
-🏗 Software Architecture Code organization and system design
-🧪 Programming Practices Testing, debugging, and refinement
+<br>Area Focus<br>
+🧱 Data Structures Lists, Stacks, and Queues<br>
+⚙️ Algorithms Problem-solving and logical thinking<br>
+🏗 Software Architecture Code organization and system design<br>
+🧪 Programming Practices Testing, debugging, and refinement<br>
 </div>
-My Learning Approach
+
 <div align="center">
+<br>My Learning Approach<br>
 Understand → Design → Implement → Test → Improve
 </div>
 
@@ -144,7 +149,7 @@ Understand → Design → Implement → Test → Improve
 ⸻
 
 
-🐍 My Contribution Journey
+<h3>🐍 My Contribution Journey</h3>
 <div align="center">
 <img src="https://github.com/Feddah-NOVA-X/snake.yml/blob/output/github-contribution-grid-snake.svg" />
 </div>
@@ -153,7 +158,7 @@ Understand → Design → Implement → Test → Improve
 ⸻
 
 
-🧠 My Philosophy
+<h3>🧠 My Philosophy</h3>
 <div align="center">
 Code is not just about telling a computer what to do.
 It’s about understanding problems, discovering connections, and designing meaningful solutions.
@@ -177,5 +182,5 @@ Keep learning. Keep building. Stay curious.
 
 
 
-📊 GitHub Overview
+<h3>📊 GitHub Overview</h3>
 <div align="center">

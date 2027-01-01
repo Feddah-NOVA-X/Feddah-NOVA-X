@@ -15,7 +15,8 @@ I enjoy programming, connecting ideas, and discovering how different systems wor
 ⸻
 
 
-🌷 About Me
+#🌷 About Me
+
 I’m a self-taught developer passionate about programming, logical thinking, and software engineering.
 I enjoy understanding how things work and turning complex problems into structured, reliable systems.
 🐍 Focused on Python and software development.
